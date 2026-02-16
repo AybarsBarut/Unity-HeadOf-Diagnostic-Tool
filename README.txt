@@ -1,17 +1,3 @@
-# HeadOf Pozisyon Düzeltme Rehberi
-
-## Sorun Neydi?
-
-Scenario 5 (Ders sahnesi) içinde karakterler birbirlerine bakarken yanlış yüksekliklere bakıyorlardı:
-- **Anne** → Öğretmen'e bakarken göğüs seviyesine bakıyordu (kafasına bakması gerekirken)
-- **Kız (Deniz)** → Yetişkinlere bakarken gereğinden fazla yukarı bakıyordu
-
-## Çözüm: HeadOfDiagnostic Script
-
-`HeadOfDiagnostic.cs` script'i oluşturuldu. Bu script:
-- Tüm karakterlerin HeadOf pozisyonlarını analiz eder
-- Her karakter için ayrı ayrı HeadOf yüksekliğini ayarlar
-- Scene view'da görsel olarak HeadOf pozisyonlarını gösterir
 
 ## Kullanım
 
@@ -48,8 +34,8 @@ Belirli karakterler için farklı yükseklikler ayarlamak için:
 
 | Karakter | Percentage | Açıklama |
 |----------|-----------|----------|
-| **Yetişkinler** (Anne, Öğretmen) | `0.90` | Karakterin %90'ı yüksekliğinde |
-| **Çocuk** (Kız/Deniz) | `0.88` | Biraz daha aşağı (çocuk daha kısa) |
+| **Yetişkinler* | `0.90` | Karakterin %90'ı yüksekliğinde |
+| **Çocuk** | `0.88` | Biraz daha aşağı (çocuk daha kısa) |
 
 ### 4. Manuel Offset Kullanımı
 
@@ -162,4 +148,5 @@ Düzeltmeleri kalıcı yapmak için:
    - Örnek: 1.7m karakter × 0.9 = 1.53m Y pozisyonu
 
 ---
+
 
