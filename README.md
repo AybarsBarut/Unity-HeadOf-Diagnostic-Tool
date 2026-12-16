@@ -1,8 +1,10 @@
 # Unity HeadOf Diagnostic Tool
 
-![type](https://img.shields.io/badge/type-Unity%20diagnostic%20tool-blue) ![tech](https://img.shields.io/badge/tech-C%23%20%2F%20Unity-black) ![status](https://img.shields.io/badge/status-active-green)
+![Unity VR Avatar Diagnostic Tool](https://img.shields.io/badge/type-Unity%20diagnostic%20tool-blue) ![C# and Unity](https://img.shields.io/badge/tech-C%23%20%2F%20Unity-black) ![Project Status: Active](https://img.shields.io/badge/status-active-green)
 
 **Unity HeadOf Diagnostic Tool** is a Unity character head transform diagnostic and correction helper for improving animation alignment, VR consistency, and avatar setup workflows.
+
+**Türkçe Özet:** Unity projelerinde humanoid karakterlerin kafa (head) transform hizalamasını denetleyerek VR kamera tutarlılığını ve avatar kurulumunu iyileştiren tanılama ve düzeltme aracıdır.
 
 Designed for Unity developers, VR/XR scenario builders, character rigging workflows, animation teams, and simulation projects with many humanoid characters.
 
@@ -21,14 +23,6 @@ Copy `HeadOfDiagnostic.cs` into your Unity project and attach it to an empty Gam
 ## Usage
 
 Enable auto-find and auto-fix options in the Inspector, tune head height percentage or per-character offsets, then test in Play Mode.
-
-## SEO Keywords
-
-Unity head diagnostic tool, Unity character rigging helper, Unity VR avatar alignment, head transform correction Unity, Unity animation diagnostic, XR character alignment
-
-## GitHub Topics
-
-`unity`, `character-rigging`, `animation-tools`, `vr`, `xr`, `diagnostic-tool`, `csharp`
 
 ## Repository
 
